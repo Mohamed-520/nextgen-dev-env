@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evolution of Top AI Models</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Evolution of Top AI Models</h1>
+    <p>Comparison of leading models from their first release to the latest version.</p>
+    <button id="theme-toggle">Dark Mode</button>
+  </header>
+  <main>
+    <div class="table-container">
+      <table id="ai-table">
+        <thead>
+          <tr>
+            <th data-column="0">Model</th>
+            <th data-column="1">First Release</th>
+            <th data-column="2">Latest Release</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/gpt.svg" alt="OpenAI logo" />GPT</td>
+            <td data-label="First Release"><strong>2018 – GPT-1</strong><ul><li>117M parameters</li><li>Generative pre-training</li></ul></td>
+            <td data-label="Latest Release"><strong>2023 – GPT-4</strong><ul><li>Multimodal reasoning</li><li>Improved safety</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/bert.svg" alt="Google logo" />BERT</td>
+            <td data-label="First Release"><strong>2018 – BERT Base</strong><ul><li>Bidirectional NLP understanding</li><li>Pre-training + fine-tuning</li></ul></td>
+            <td data-label="Latest Release"><strong>2020 – BERT Enhancements</strong><ul><li>Larger models &amp; tasks</li><li>Widespread adoption</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/llama.svg" alt="Meta logo" />LLaMA</td>
+            <td data-label="First Release"><strong>2023 – LLaMA 1</strong><ul><li>Open weights 7B–65B</li><li>Efficient training</li></ul></td>
+            <td data-label="Latest Release"><strong>2024 – LLaMA 3</strong><ul><li>Stronger reasoning</li><li>Developer-friendly</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/palm.svg" alt="Google logo" />PaLM</td>
+            <td data-label="First Release"><strong>2022 – PaLM</strong><ul><li>540B parameters</li><li>Few-shot learning</li></ul></td>
+            <td data-label="Latest Release"><strong>2023 – PaLM 2</strong><ul><li>Multilingual &amp; coding</li><li>Better efficiency</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/claude.svg" alt="Anthropic logo" />Claude</td>
+            <td data-label="First Release"><strong>2023 – Claude 1</strong><ul><li>Constitutional AI</li><li>Helpful dialogue</li></ul></td>
+            <td data-label="Latest Release"><strong>2024 – Claude 3</strong><ul><li>200K token context</li><li>Advanced reasoning</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/dalle.svg" alt="OpenAI logo" />DALL·E</td>
+            <td data-label="First Release"><strong>2021 – DALL·E</strong><ul><li>Text-to-image synthesis</li><li>Creative generation</li></ul></td>
+            <td data-label="Latest Release"><strong>2023 – DALL·E 3</strong><ul><li>Better text rendering</li><li>Safety filters</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/stable-diffusion.svg" alt="Stable Diffusion icon" />Stable Diffusion</td>
+            <td data-label="First Release"><strong>2022 – SD 1.4</strong><ul><li>Open-source image model</li><li>Runs on consumer GPUs</li></ul></td>
+            <td data-label="Latest Release"><strong>2023 – SDXL</strong><ul><li>Higher resolution</li><li>Improved realism</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/alphago.svg" alt="AlphaGo icon" />AlphaGo</td>
+            <td data-label="First Release"><strong>2016 – AlphaGo</strong><ul><li>Reinforcement learning</li><li>Beat Go champions</li></ul></td>
+            <td data-label="Latest Release"><strong>2017 – AlphaGo Zero</strong><ul><li>No human data</li><li>Superior strength</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/midjourney.svg" alt="Midjourney icon" />Midjourney</td>
+            <td data-label="First Release"><strong>2022 – Midjourney v1</strong><ul><li>Closed beta</li><li>Artistic images</li></ul></td>
+            <td data-label="Latest Release"><strong>2024 – Midjourney v6</strong><ul><li>Photorealism</li><li>Prompt control</li></ul></td>
+          </tr>
+          <tr>
+            <td class="model" data-label="Model"><img src="images/gemini.svg" alt="Google Gemini logo" />Gemini</td>
+            <td data-label="First Release"><strong>2023 – Gemini 1.0</strong><ul><li>Multimodal foundation</li><li>Google DeepMind</li></ul></td>
+            <td data-label="Latest Release"><strong>2024 – Gemini 1.5</strong><ul><li>Extended context</li><li>Advanced reasoning</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <footer>
+    <p>Data compiled for demonstration purposes.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
